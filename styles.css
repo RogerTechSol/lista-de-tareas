@@ -1,27 +1,30 @@
 /* 1. Configuración General */
 * {
+    
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
 body {
+    background: url(large_lista-tareas.jpg);
     font-family: 'Segoe UI', Arial, sans-serif;
     background-color: #f0f2f5;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    height: 150vh;
 }
 
 /* 2. Contenedor Principal */
-.container {
-    background: #ffffff;
+.container {center center;
+    background: white;
+    background-size: cover;
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    width: 100%;
-    max-width: 350px;
+    width: 30%;
+    height: 55%; 
 }
 
 h2 {
@@ -35,7 +38,7 @@ h2 {
 .todo-item {
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
+    margin-bottom: 35px;
 }
 
 /* Ocultamos el checkbox real */
@@ -99,6 +102,9 @@ input[type="checkbox"]:checked + label::after {
 }
 
 .footer a {
+    display: flex;
+    justify-content: center;
+    align-content: end;
     text-decoration: none;
     color: #007bff;
     font-weight: 700;
@@ -110,4 +116,30 @@ input[type="checkbox"]:checked + label::after {
 .footer a:hover {
     color: #0056b3;
     text-shadow: 0px 0px 5px rgba(0,123,255,0.2);
+}
+
+
+.buttons-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-reset {
+    background-color: #ff4d4d; /* Un rojo suave para indicar "borrar" */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer; /* Lo que aprendimos antes */
+    transition: background 0.3s ease;
+}
+
+.btn-reset:hover {
+    background-color: blue; /* Se oscurece al pasar el mouse */
+}
+
+.btn-reset:active {
+    transform: scale(0.95); /* Efecto de que se hunde al hacer clic */
 }
