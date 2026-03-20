@@ -1,0 +1,113 @@
+/* 1. Configuración General */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 2. Contenedor Principal */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 350px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+/* 3. Estilos de la Lista de Tareas */
+.todo-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Ocultamos el checkbox real */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Estilo del texto y el círculo personalizado */
+label {
+    position: relative;
+    padding-left: 35px;
+    color: #444;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* El círculo del checkbox */
+label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    border: 2px solid #007bff;
+    border-radius: 6px; /* Bordes ligeramente redondeados */
+    background: #fff;
+    transition: 0.3s;
+}
+
+/* 4. Lógica de "Completado" (Checkbox Hack) */
+input[type="checkbox"]:checked + label {
+    color: #bbb;
+    text-decoration: line-through;
+}
+
+input[type="checkbox"]:checked + label::before {
+    background: #007bff;
+}
+
+/* El "ganchito" de completado */
+input[type="checkbox"]:checked + label::after {
+    content: "✓";
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 5. Estilos del Footer (Tu Nombre) */
+.footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #0056b3;
+    text-shadow: 0px 0px 5px rgba(0,123,255,0.2);
+}
